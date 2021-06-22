@@ -1,4 +1,3 @@
-Welcome to the Arm-control-interface-design wiki!
 صممت واجهه التحكم بالذراع 
 استخدمت لغه html
 وصممتها بشكل range slider
